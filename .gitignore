@@ -1,0 +1,6 @@
+.nextflow*
+work/
+results/
+*.egg-info/
+__pycache__/
+.env/
